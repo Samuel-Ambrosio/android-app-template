@@ -32,17 +32,17 @@ internal val BaseLightAppColors =
         primaryVariant = blueberry,
         secondaryVariant = azureWhite,
         colorScheme =
-        lightColorScheme(
-            primary = celticBlueLight,
-            secondary = azureWhite,
-            background = Color.White,
-            surface = lotion,
-            surfaceContainer = cultured,
-            onPrimary = Color.White,
-            onSecondary = Color.White,
-            onSurface = eerieBlack,
-            onBackground = eerieBlack,
-        )
+            lightColorScheme(
+                primary = celticBlueLight,
+                secondary = azureWhite,
+                background = Color.White,
+                surface = lotion,
+                surfaceContainer = cultured,
+                onPrimary = Color.White,
+                onSecondary = Color.White,
+                onSurface = eerieBlack,
+                onBackground = eerieBlack,
+            )
     )
 
 internal val BaseDarkAppColors =
@@ -54,15 +54,15 @@ internal val BaseDarkAppColors =
         primaryVariant = celticBlueLight,
         secondaryVariant = azureWhite,
         colorScheme =
-        darkColorScheme(
-            primary = blueberry,
-            secondary = azureWhite,
-            background = eerieBlack,
-            surface = raisinBlack,
-            surfaceContainer = jet,
-            onPrimary = Color.White,
-            onSecondary = Color.White,
-            onSurface = Color.White,
-            onBackground = Color.White,
-        )
+            darkColorScheme(
+                primary = blueberry,
+                secondary = azureWhite,
+                background = eerieBlack,
+                surface = raisinBlack,
+                surfaceContainer = jet,
+                onPrimary = Color.White,
+                onSecondary = Color.White,
+                onSurface = Color.White,
+                onBackground = Color.White,
+            )
     )

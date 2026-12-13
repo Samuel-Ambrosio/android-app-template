@@ -22,9 +22,10 @@ class MainActivity : ComponentActivity() {
         setAppThemeContent {
             AppScaffold(
                 modifier =
-                Modifier.fillMaxSize()
-                    .statusBarsPadding()
-                    .navigationBarsPadding(),
+                    Modifier
+                        .fillMaxSize()
+                        .statusBarsPadding()
+                        .navigationBarsPadding(),
             )
         }
     }
