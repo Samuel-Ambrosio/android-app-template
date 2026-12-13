@@ -9,8 +9,10 @@ internal val blueberry = Color(0xFF4F7FFA)
 internal val azureWhite = Color(0xFFD2DFFF)
 
 internal val lotion = Color(0xFFFBFBFB)
+internal val cultured = Color(0xFFF0F0F2)
 internal val eerieBlack = Color(0xFF201D1D)
 internal val raisinBlack = Color(0xFF242222)
+internal val jet = Color(0xFF2F2C2C)
 
 internal val celticBlue = Color(0xFF2365C7)
 internal val americanGreen = Color(0xFF49B336)
@@ -35,6 +37,7 @@ internal val BaseLightAppColors =
             secondary = azureWhite,
             background = Color.White,
             surface = lotion,
+            surfaceContainer = cultured,
             onPrimary = Color.White,
             onSecondary = Color.White,
             onSurface = eerieBlack,
@@ -56,6 +59,7 @@ internal val BaseDarkAppColors =
             secondary = azureWhite,
             background = eerieBlack,
             surface = raisinBlack,
+            surfaceContainer = jet,
             onPrimary = Color.White,
             onSecondary = Color.White,
             onSurface = Color.White,

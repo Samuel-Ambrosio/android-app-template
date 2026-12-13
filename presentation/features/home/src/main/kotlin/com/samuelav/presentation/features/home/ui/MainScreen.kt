@@ -12,8 +12,10 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.samuelav.domain.model.models.Todo
+import com.samuelav.domain.model.models.fakeTodos
 import com.samuelav.domain.model.utils.Error
 import com.samuelav.presentation.common.R
 import com.samuelav.presentation.common.extensions.handleErrorMessage
@@ -22,6 +24,7 @@ import com.samuelav.presentation.common.ui.composables.base.ButtonText
 import com.samuelav.presentation.common.ui.composables.base.Heading1
 import com.samuelav.presentation.common.ui.composables.base.Screen
 import com.samuelav.presentation.common.ui.composables.components.AppButton
+import com.samuelav.presentation.common.ui.theme.AppTheme
 import com.samuelav.presentation.common.ui.theme.AppTheme.colors
 import com.samuelav.presentation.common.ui.theme.AppTheme.spacing
 import org.koin.androidx.compose.koinViewModel
@@ -76,5 +79,35 @@ private fun MainReadyContent(todos: List<Todo>) {
         verticalArrangement = Arrangement.Center,
     ) {
         Heading1(text = "Todos: ${todos.size}")
+    }
+}
+
+@Preview
+@Composable
+private fun MainScreenLoadingPreview() {
+    AppTheme {
+        Screen(titleTopBar = stringResource(id = R.string.nav_item_home)) {
+            MainLoadingContent()
+        }
+    }
+}
+
+@Preview
+@Composable
+private fun MainScreenReadyPreview() {
+    AppTheme {
+        Screen(titleTopBar = stringResource(id = R.string.nav_item_home)) {
+            MainReadyContent(todos = fakeTodos)
+        }
+    }
+}
+
+@Preview
+@Composable
+private fun MainScreenFailurePreview() {
+    AppTheme {
+        Screen(titleTopBar = stringResource(id = R.string.nav_item_home)) {
+            MainFailureContent(error = Error.Network, onRetryClick = {})
+        }
     }
 }
