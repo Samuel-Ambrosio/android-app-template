@@ -4,8 +4,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -65,16 +64,16 @@ private fun AppBottomNavigationBarContent(
 ) {
     Surface(
         modifier =
-        Modifier.fillMaxWidth()
-            .padding(horizontal = spacing.m, vertical = spacing.xs)
-            .height(BAR_HEIGHT),
+            Modifier
+                .padding(horizontal = spacing.m, vertical = spacing.xs)
+                .height(BAR_HEIGHT),
         shape = CircleShape,
         color = colors.surfaceContainer.copy(alpha = BAR_ALPHA),
         contentColor = colors.primary,
     ) {
         Row(
-            modifier = Modifier.fillMaxSize(),
-            horizontalArrangement = Arrangement.SpaceEvenly,
+            modifier = Modifier.fillMaxHeight().padding(horizontal = spacing.m),
+            horizontalArrangement = Arrangement.spacedBy(spacing.m),
             verticalAlignment = Alignment.CenterVertically,
         ) {
             navItems.forEach { navItem ->
@@ -103,14 +102,15 @@ private fun AppBottomNavigationBarItem(
 
     Box(
         modifier =
-        Modifier.size(width = ITEM_WIDTH, height = ITEM_HEIGHT)
-            .clip(CircleShape)
-            .background(selectionBackground)
-            .selectable(
-                selected = isSelected,
-                role = Role.Tab,
-                onClick = onClick,
-            ),
+            Modifier
+                .size(width = ITEM_WIDTH, height = ITEM_HEIGHT)
+                .clip(CircleShape)
+                .background(selectionBackground)
+                .selectable(
+                    selected = isSelected,
+                    role = Role.Tab,
+                    onClick = onClick,
+                ),
         contentAlignment = Alignment.Center,
     ) {
         Icon(
